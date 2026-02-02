@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>グーネちゃんの「職場生存能力テスト」</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="card fade-in">
+            <div class="content">
+                <div class="hero-img" id="hero-placeholder"></div>
+                <h1>職場生存能力テスト</h1>
+                <p class="description">理不尽、残業、人間関係...<br>あなたは、この「ぐぬぬ」な社会を<br>生き残る力を持っていますか？</p>
+                <button class="btn" onclick="startQuiz()">診断を開始する</button>
+            </div>
+        </div>
+
+        <!-- Question Screen -->
+        <div id="quiz-screen" class="card hidden">
+            <div class="content">
+                <div class="question-header">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <p id="question-count" class="description">Q 1 / 10</p>
+                </div>
+                <div id="question-text" class="question-text">質問が入ります...</div>
+                <div id="options" class="options">
+                    <!-- Options injected by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="card hidden">
+            <div class="content">
+                <p class="result-type">Your Type is...</p>
+                <h2 id="result-title" class="result-title">タイプ名</h2>
+                <div id="result-desc" class="result-desc">
+                    ここに診断結果の解説が入ります。
+                </div>
+
+                <div class="lead-form">
+                    <p class="description">詳細なアドバイスと、<br>あなたのタイプ専用「魔除け壁紙」をメールで送ります。</p>
+                    <div class="input-group">
+                        <label for="email">メールアドレス</label>
+                        <input type="email" id="email" placeholder="example@areaweb.jp">
+                    </div>
+                    <button class="btn" onclick="submitLead()">壁紙を受け取る</button>
+                    <p style="font-size: 0.7rem; margin-top: 1rem; color: #666;">
+                        ※登録することでプロト企画のニュースレターに同意したことになります。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
